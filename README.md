@@ -86,7 +86,7 @@ The system separates responsibilities clearly between users and administrators t
 - Frontend: Netlify
 - Backend: Cloud-based server
 
----
+----
 
 ## 🌍 Live Demo
 
