@@ -18,7 +18,7 @@ In malls, offices, and public places, parking management is often:
 
 *ParkEasy* addresses these issues by offering a *centralized digital platform* for parking management.
 
----
+----
 
 ## 💡 Solution
 
