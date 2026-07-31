@@ -29,7 +29,7 @@ In malls, offices, and public places, parking management is often:
 
 The system separates responsibilities clearly between users and administrators to ensure smooth operation.
 
----
+----
 
 ## 👥 User Roles
 
