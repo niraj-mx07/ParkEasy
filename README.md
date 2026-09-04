@@ -7,7 +7,7 @@ The system reduces manual effort, avoids parking congestion, and provides a stru
 
 This project demonstrates the practical use of *full-stack web development concepts, **role-based access control, and **real-world problem solving and a scalable*.
 
-----
+-----
 
 ## 🎯 Problem Statement
 
